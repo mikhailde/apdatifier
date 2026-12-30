@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: apdatifier\n"
 "Report-Msgid-Bugs-To: https://github.com/exequtic/apdatifier\n"
-"POT-Creation-Date: 2026-11-24 02:43+0500\n"
+"POT-Creation-Date: 2026-12-30 04:04+0300\n"
 "PO-Revision-Date: 2026-05-28 17:32+0300\n"
 "Last-Translator: exequtic\n"
 "Language-Team: \n"
@@ -358,6 +358,10 @@ msgstr "Не удалось получить новости "
 #: ../contents/tools/tools.js
 msgid "Set a custom terminal command in the widget settings."
 msgstr "Укажите свою команду терминала в настройках виджета."
+
+#: ../contents/tools/tools.js
+msgid "Could not open the terminal"
+msgstr ""
 
 #: ../contents/tools/tools.js
 msgid "Exit code: "
@@ -1100,6 +1104,48 @@ msgstr "Проверка подключения"
 #: ../contents/ui/configuration/General.qml
 msgid "Respect metered connection"
 msgstr "Учитывать лимитное соединение"
+
+#: ../contents/ui/configuration/General.qml
+msgid "Proxy"
+msgstr "Прокси"
+
+#: ../contents/ui/configuration/General.qml
+msgid "Default (Environment)"
+msgstr "По умолчанию (окружение)"
+
+#: ../contents/ui/configuration/General.qml
+msgid "System (KDE)"
+msgstr "Системный (KDE)"
+
+#: ../contents/ui/configuration/General.qml
+msgid ""
+"Uses proxy settings from KDE System Settings (PAC/WPAD scripts are not "
+"supported)."
+msgstr ""
+"Использует настройки прокси из Параметров системы KDE (скрипты PAC/WPAD не "
+"поддерживаются)."
+
+#: ../contents/ui/configuration/General.qml
+msgid "Proxy URL"
+msgstr "URL прокси"
+
+#: ../contents/ui/configuration/General.qml
+msgid "Supported schemes: %1.<br>Optional authentication: %2"
+msgstr "Поддерживаемые схемы: %1.<br>Необязательная авторизация: %2"
+
+#: ../contents/ui/configuration/General.qml
+msgid "Enter a valid proxy URL with scheme (e.g. %1 or %2)"
+msgstr "Введите корректный URL прокси со схемой (например, %1 или %2)"
+
+#: ../contents/ui/configuration/General.qml
+msgid "No proxy"
+msgstr "Без прокси"
+
+#: ../contents/ui/configuration/General.qml
+msgid "Comma-separated list of hosts, domains, or CIDRs that bypass the proxy."
+msgstr ""
+"Список хостов, доменов или подсетей CIDR через запятую, для которых прокси "
+"не используется."
 
 #: ../contents/ui/configuration/Rules.qml
 msgid "Name"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: apdatifier\n"
 "Report-Msgid-Bugs-To: https://github.com/exequtic/apdatifier\n"
-"POT-Creation-Date: 2026-11-24 02:43+0500\n"
+"POT-Creation-Date: 2026-12-30 04:04+0300\n"
 "PO-Revision-Date: 2025-12-05 11:00+0300\n"
 "Last-Translator: Your Name <your.email@example.com>\n"
 "Language-Team: Turkish <LL@li.org>\n"
@@ -347,6 +347,10 @@ msgstr "Haberler alınamıyor "
 
 #: ../contents/tools/tools.js
 msgid "Set a custom terminal command in the widget settings."
+msgstr ""
+
+#: ../contents/tools/tools.js
+msgid "Could not open the terminal"
 msgstr ""
 
 #: ../contents/tools/tools.js
@@ -1020,6 +1024,42 @@ msgstr "Bağlantı denetimi"
 #: ../contents/ui/configuration/General.qml
 msgid "Respect metered connection"
 msgstr "Ölçülü bağlantıya uy"
+
+#: ../contents/ui/configuration/General.qml
+msgid "Proxy"
+msgstr ""
+
+#: ../contents/ui/configuration/General.qml
+msgid "Default (Environment)"
+msgstr ""
+
+#: ../contents/ui/configuration/General.qml
+msgid "System (KDE)"
+msgstr ""
+
+#: ../contents/ui/configuration/General.qml
+msgid "Uses proxy settings from KDE System Settings (PAC/WPAD scripts are not supported)."
+msgstr ""
+
+#: ../contents/ui/configuration/General.qml
+msgid "Proxy URL"
+msgstr ""
+
+#: ../contents/ui/configuration/General.qml
+msgid "Supported schemes: %1.<br>Optional authentication: %2"
+msgstr ""
+
+#: ../contents/ui/configuration/General.qml
+msgid "Enter a valid proxy URL with scheme (e.g. %1 or %2)"
+msgstr ""
+
+#: ../contents/ui/configuration/General.qml
+msgid "No proxy"
+msgstr ""
+
+#: ../contents/ui/configuration/General.qml
+msgid "Comma-separated list of hosts, domains, or CIDRs that bypass the proxy."
+msgstr ""
 
 #: ../contents/ui/configuration/Rules.qml
 msgid "Name"
